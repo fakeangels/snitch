@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Required Notice: Copyright 2026 STACK (https://github.com/333stack/snitch). Licensed under PolyForm Noncommercial 1.0.0, see LICENSE.md.
+# Required Notice: Copyright 2026 STACK (https://github.com/fakeangels/snitch). Licensed under PolyForm Noncommercial 1.0.0, see LICENSE.md.
 """Install Google's offline carrier-prefix data without sending phone numbers."""
 import argparse
 from datetime import datetime, timezone
