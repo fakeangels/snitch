@@ -1,4 +1,4 @@
-Required Notice: Copyright 2026 STACK (https://github.com/fakeangels/snitch)
+Required Notice: Copyright 2026 Joshua Manzer (https://github.com/fakeangels/snitch)
 
 Commercial use of any kind requires prior written permission from the licensor (contact: https://github.com/fakeangels).
 

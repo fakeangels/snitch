@@ -25,4 +25,4 @@ Use it only on targets you're authorised to research, and respect each site's te
 
 ## License
 
-Copyright 2026 STACK. [PolyForm Noncommercial 1.0.0](LICENSE.md): use, modify and share for noncommercial purposes, always credit the author (keep the `Required Notice` line and the license with every copy), and get written permission before any commercial use. `third_party/nlohmann` is MIT; `data/username-sites.json` is adapted from WhatsMyName under CC BY-SA 4.0.
+Copyright 2026 Joshua Manzer. [PolyForm Noncommercial 1.0.0](LICENSE.md): use, modify and share for noncommercial purposes, always credit the author (keep the `Required Notice` line and the license with every copy), and get written permission before any commercial use. `third_party/nlohmann` is MIT; `data/username-sites.json` is adapted from WhatsMyName under CC BY-SA 4.0.

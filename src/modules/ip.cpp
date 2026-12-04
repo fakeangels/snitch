@@ -1,4 +1,4 @@
-// Required Notice: Copyright 2026 STACK (https://github.com/fakeangels/snitch). Licensed under PolyForm Noncommercial 1.0.0, see LICENSE.md.
+// Required Notice: Copyright 2026 Joshua Manzer (https://github.com/fakeangels/snitch). Licensed under PolyForm Noncommercial 1.0.0, see LICENSE.md.
 #include <arpa/inet.h>
 
 #include <stdexcept>
