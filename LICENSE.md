@@ -1,6 +1,6 @@
-Required Notice: Copyright 2026 STACK (https://github.com/333stack/snitch)
+Required Notice: Copyright 2026 STACK (https://github.com/fakeangels/snitch)
 
-Commercial use of any kind requires prior written permission from the licensor (contact: https://github.com/333stack).
+Commercial use of any kind requires prior written permission from the licensor (contact: https://github.com/fakeangels).
 
 Third-party parts keep their own licenses: `third_party/nlohmann/` (MIT, see its LICENSE.MIT) and `data/username-sites.json` (adapted from WhatsMyName, CC BY-SA 4.0, see the license header in that file).
 
